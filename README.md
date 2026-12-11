@@ -10,9 +10,7 @@ Chaque matin, un infogérant sait quelles sauvegardes de ses clients ont échou�
 
 *Aperçu produit par le vrai collecteur avec un parc d'exemple (`go run ./outils/apercu`).*
 
-## Le brief
-
-> Ce projet est un cas d'étude. L'infogérant et ses clients sont fictifs ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 Une société d'infogérance gère les serveurs de 40 PME, sous Windows et sous Linux. Les sauvegardes tournent la nuit, mais personne ne vérifie qu'elles ont vraiment marché. Une sauvegarde qui échoue en silence, on la découvre le jour où il faut restaurer.
 
